@@ -3,8 +3,8 @@
 
 # Use a custom theme
 # Use the 'skyline' theme by default in Terminal.app
-TERM_PROFILE='skyline';
-TERM_PATH='../';
+TERM_PROFILE='skyline'
+TERM_PATH="$HOME/dotfiles/mac/terminal/"
 CURRENT_PROFILE="$(defaults read com.apple.terminal 'Default Window Settings')";
 if [ "${CURRENT_PROFILE}" != "${TERM_PROFILE}" ]; then
     open "$TERM_PATH$TERM_PROFILE.terminal"

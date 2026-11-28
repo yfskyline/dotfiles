@@ -28,3 +28,6 @@ do
 	echo "[RUN] $script"
 	bash "$SCRIPT_DIR/$script"
 done
+
+# iTerm2
+bash "$HOME/dotfiles/mac/iterm2/defaults.sh"
