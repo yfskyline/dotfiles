@@ -1,5 +1,251 @@
 {
     "workbench.colorTheme": "Dark+",
     "security.workspace.trust.untrustedFiles": "open",
-    "editor.inlineSuggest.enabled": true
+    "editor.inlineSuggest.enabled": true,
+    "[markdown]": {
+        "editor.fontFamily": "'Source Code Pro', 'Osaka-Mono', Osaka, monospace",
+        "editor.fontSize": 18,
+        "editor.lineHeight": 23,
+        "editor.fontLigatures": false,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false,
+        "editor.wordWrap": "on",
+        "editor.semanticHighlighting.enabled": false
+    },
+    "editor.tokenColorCustomizations": {
+        "[Dark+]": {
+            "textMateRules": [
+                {
+                    "name": "MD plain text",
+                    "scope": [
+                        "text.html.markdown",
+                        "text.html.markdown meta.paragraph.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#abb2bf",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 1",
+                    "scope": [
+                        "text.html.markdown markup.list",
+                        "text.html.markdown markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#6699cc",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 2",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list",
+                        "text.html.markdown markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#f76e79",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 3",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#98c379",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 4",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#6699cc",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 5",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#f76e79",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 6",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#98c379",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 7",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#6699cc",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 8",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#f76e79",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 9",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#98c379",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 10",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#6699cc",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 11",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#f76e79",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD list level 12",
+                    "scope": [
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#98c379",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD headings",
+                    "scope": [
+                        "text.html.markdown markup.heading",
+                        "text.html.markdown markup.heading punctuation.definition.heading.markdown",
+                        "text.html.markdown entity.name.section.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#eda35e",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "name": "MD strong",
+                    "scope": [
+                        "text.html.markdown markup.bold",
+                        "text.html.markdown punctuation.definition.bold.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#eda35e",
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "name": "MD italic",
+                    "scope": [
+                        "text.html.markdown markup.italic",
+                        "text.html.markdown punctuation.definition.italic.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#abb2bf",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "name": "MD link labels",
+                    "scope": [
+                        "text.html.markdown string.other.link.title.markdown",
+                        "text.html.markdown string.other.link.description.markdown",
+                        "text.html.markdown punctuation.definition.link.title",
+                        "text.html.markdown punctuation.definition.link.description"
+                    ],
+                    "settings": {
+                        "foreground": "#98c379",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD link URLs",
+                    "scope": [
+                        "text.html.markdown markup.underline.link",
+                        "text.html.markdown punctuation.definition.metadata.markdown",
+                        "text.html.markdown punctuation.definition.link.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#6699cc",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "name": "MD code",
+                    "scope": [
+                        "text.html.markdown markup.inline.raw",
+                        "text.html.markdown markup.raw.block",
+                        "text.html.markdown markup.fenced_code.block",
+                        "text.html.markdown markup.fenced_code.block punctuation.definition.markdown",
+                        "text.html.markdown markup.fenced_code.block fenced_code.block.language.markdown",
+                        "text.html.markdown punctuation.definition.raw.markdown"
+                    ],
+                    "settings": {
+                        "foreground": "#5c6370",
+                        "fontStyle": "italic"
+                    }
+                }
+            ]
+        }
+    }
 }
