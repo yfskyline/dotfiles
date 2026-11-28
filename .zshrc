@@ -269,6 +269,9 @@ if [ "$OS" = 'Mac' ]; then
 
 		echo "Copied file: $file" >&2
 	}
+	lmrun() {
+	op run --env-file="$HOME/private-dotfiles/mac/lmstudio/secrets.env" -- "$@"
+}
 fi
 
 
