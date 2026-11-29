@@ -11,7 +11,10 @@
         "editor.insertSpaces": true,
         "editor.detectIndentation": false,
         "editor.wordWrap": "on",
-        "editor.semanticHighlighting.enabled": false
+        "editor.semanticHighlighting.enabled": false,
+        "editor.unicodeHighlight.nonBasicASCII": false,
+        "editor.unicodeHighlight.ambiguousCharacters": false,
+        "editor.unicodeHighlight.invisibleCharacters": true
     },
     "editor.tokenColorCustomizations": {
         "[Dark+]": {
@@ -20,7 +23,7 @@
                     "name": "MD plain text",
                     "scope": [
                         "text.html.markdown",
-                        "text.html.markdown meta.paragraph.markdown"
+                        "text.html meta.paragraph.markdown"
                     ],
                     "settings": {
                         "foreground": "#abb2bf",
@@ -30,9 +33,9 @@
                 {
                     "name": "MD list level 1",
                     "scope": [
-                        "text.html.markdown markup.list",
-                        "text.html.markdown markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list",
+                        "text.html markup.list meta.paragraph.markdown",
+                        "text.html markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#6699cc",
@@ -42,9 +45,9 @@
                 {
                     "name": "MD list level 2",
                     "scope": [
-                        "text.html.markdown markup.list markup.list",
-                        "text.html.markdown markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list",
+                        "text.html markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#f76e79",
@@ -54,9 +57,9 @@
                 {
                     "name": "MD list level 3",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#98c379",
@@ -66,9 +69,9 @@
                 {
                     "name": "MD list level 4",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#6699cc",
@@ -78,9 +81,9 @@
                 {
                     "name": "MD list level 5",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#f76e79",
@@ -90,9 +93,9 @@
                 {
                     "name": "MD list level 6",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#98c379",
@@ -102,9 +105,9 @@
                 {
                     "name": "MD list level 7",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#6699cc",
@@ -114,9 +117,9 @@
                 {
                     "name": "MD list level 8",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#f76e79",
@@ -126,9 +129,9 @@
                 {
                     "name": "MD list level 9",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#98c379",
@@ -138,9 +141,9 @@
                 {
                     "name": "MD list level 10",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#6699cc",
@@ -150,9 +153,9 @@
                 {
                     "name": "MD list level 11",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#f76e79",
@@ -162,9 +165,9 @@
                 {
                     "name": "MD list level 12",
                     "scope": [
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
-                        "text.html.markdown markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list meta.paragraph.markdown",
+                        "text.html markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list markup.list punctuation.definition.list.begin.markdown"
                     ],
                     "settings": {
                         "foreground": "#98c379",
