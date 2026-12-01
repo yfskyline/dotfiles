@@ -22,4 +22,10 @@ defaults write "$APP" NSUserKeyEquivalents -dict \
 	"全員に返信"  '@r'      \
 	"Reply All"   '@r'      \
 	"返信"        "@\$r"    \
-	"Reply"       "@\$r"
+	"Reply"       "@\$r"    \
+	"日"          '@4'      \
+	"Day"         '@4'      \
+	"週"          '@5'      \
+	"Week"        '@5'      \
+	"月"          '@6'      \
+	"Month"       '@6'

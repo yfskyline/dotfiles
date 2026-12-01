@@ -4,6 +4,59 @@
             "complex_modifications": {
                 "rules": [
                     {
+                        "description": "Outlook: CMD+1/2/3 to Mail/Calendar/Copilot",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.microsoft\\.Outlook$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "1",
+                                    "modifiers": { "mandatory": ["command"] }
+                                },
+                                "to": [{ "shell_command": "/usr/bin/osascript -e 'tell application \"System Events\" to tell application process \"Microsoft Outlook\" to click menu item \"メール\" of menu 1 of menu item \"移動\" of menu 1 of menu bar item \"ビュー\" of menu bar 1' > /dev/null" }],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.microsoft\\.Outlook$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "2",
+                                    "modifiers": { "mandatory": ["command"] }
+                                },
+                                "to": [{ "shell_command": "/usr/bin/osascript -e 'tell application \"System Events\" to tell application process \"Microsoft Outlook\" to click menu item \"予定表\" of menu 1 of menu item \"移動\" of menu 1 of menu bar item \"ビュー\" of menu bar 1' > /dev/null" }],
+                                "type": "basic"
+                            },
+                            {
+                                "conditions": [
+                                    {
+                                        "bundle_identifiers": [
+                                            "^com\\.microsoft\\.Outlook$"
+                                        ],
+                                        "type": "frontmost_application_if"
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "3",
+                                    "modifiers": { "mandatory": ["command"] }
+                                },
+                                "to": [{ "shell_command": "/usr/bin/osascript -e 'tell application \"System Events\" to tell application process \"Microsoft Outlook\" to click menu item \"Copilot\" of menu 1 of menu item \"移動\" of menu 1 of menu bar item \"ビュー\" of menu bar 1' > /dev/null" }],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
                         "description": "Windows App: Left CMD to English, Right CMD to Japanese",
                         "manipulators": [
                             {

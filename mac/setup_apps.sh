@@ -114,6 +114,14 @@ setup_app notion "Notion" \
 setup_app outlook "Microsoft Outlook" \
 	"Sign in to your email accounts and verify keyboard shortcuts."
 
+# Outlook navigation shortcuts require Karabiner UI scripting permissions.
+setup_app outlook-navigation "Microsoft Outlook" \
+	"Verify CMD+1/2/3 (Mail/Calendar/Copilot).
+If prompted, allow Karabiner to control System Events.
+If the shortcuts do not work, grant Karabiner Accessibility permission in
+System Settings > Privacy & Security > Accessibility.
+Verify CMD+4/5/6 (Day/Week/Month) before marking this step complete."
+
 if [[ "$found" -eq 0 ]]; then
 	printf '%s\n' "$FAILED Unknown app: $target" >&2
 	exit 2
