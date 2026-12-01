@@ -23,6 +23,7 @@ for script in \
 	setup_mail.sh \
 	setup_display.sh \
 	setup_windowmanager.sh \
+	setup_windows_app.sh \
 	setup_others.sh
 do
 	echo "[RUN] $script"
