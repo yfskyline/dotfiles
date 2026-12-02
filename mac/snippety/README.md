@@ -204,3 +204,31 @@ Container版に戻すときは逆の順序で切り替える。旧LaunchAgentを
 
 - https://snippety.app/help/macos/snippety-helper/
 - https://developer.apple.com/videos/play/wwdc2023/10053/ (App data protection)
+
+## Automated Backup
+
+- CLI: `/usr/local/bin/snippety`
+- Setup: `mac/setup/setup_snippety_backup.sh`
+- Script: `mac/snippety/backup.sh`
+- LaunchAgent: `com.skyline.snippety.backup`
+- Backup directory: `~/.local/state/dotfiles/snippety/backups/`
+- Format: `YYYY-MM-DD.json`
+- Interval: Check hourly and export once per day
+- Retention: Unlimited
+- Permissions: Directory 700 / File 600
+- Validation: JSON syntax check and atomic replacement
+- Full Disk Access: Not required in the tested environment
+
+### Manual Backup
+
+```bash
+~/dotfiles/mac/snippety/backup.sh --force
+```
+
+### Logs
+
+- `~/.local/state/dotfiles/snippety/backup.log`
+- `~/.local/state/dotfiles/snippety/backup-error.log`
+
+Backup files may contain sensitive data and must not be committed
+to the public dotfiles repository.

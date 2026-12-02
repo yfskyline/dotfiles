@@ -24,6 +24,7 @@ for script in \
 	setup_display.sh \
 	setup_windowmanager.sh \
 	setup_windows_app.sh \
+	setup_snippety_backup.sh \
 	setup_others.sh
 do
 	echo "[RUN] $script"
