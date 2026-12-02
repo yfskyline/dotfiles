@@ -66,9 +66,12 @@ if [ $OS = 'Mac' ]; then
 	ln -sf ~/dotfiles/mac/hammerspoon/init.lua ~/.hammerspoon/init.lua
 
 	# Raycast
-	mkdir -p "$HOME/.config/raycast/scripts"
-	ln -sf "$HOME/dotfiles/mac/raycast/scripts/add-notion-todo.py" \
-		"$HOME/.config/raycast/scripts/add-notion-todo.py"
+	mkdir -p "$HOME/.config/raycast/"
+	if [[ ! -e "$HOME/.config/raycast/scripts" &&
+	! -L "$HOME/.config/raycast/scripts" ]]; then
+	ln -s "$HOME/dotfiles/mac/raycast/scripts" \
+		"$HOME/.config/raycast/scripts"
+	fi
 
 	# Visual Studio Code
 	mkdir -p ~/Library/Application\ Support/Code/User/
