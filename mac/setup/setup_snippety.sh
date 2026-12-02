@@ -237,3 +237,21 @@ elif [[ "$SKIP_LOGIN_PROMPT" != 1 ]]; then
 		printf 'Non-interactive session: please verify the login item manually.\n'
 	fi
 fi
+
+# Optional: hide the Automator progress icon.
+if [[ "$SKIP_LOGIN_PROMPT" != 1 ]]; then
+	printf '\n[Optional] Menu Bar\n'
+	printf 'System Settings > Menu Bar > ScriptMonitor > OFF\n'
+
+	if [[ -t 0 && -t 1 ]]; then
+		if read -r -p 'Open Menu Bar settings? [y/N] ' reply; then
+			case "$reply" in
+				[yY]|[yY][eE][sS])
+					if ! /usr/bin/open 'x-apple.systempreferences:com.apple.ControlCenter-Settings.extension'; then
+						printf 'Could not open Menu Bar settings. Open them manually.\n' >&2
+					fi
+					;;
+			esac
+		fi
+	fi
+fi

@@ -232,3 +232,12 @@ Container版に戻すときは逆の順序で切り替える。旧LaunchAgentを
 
 Backup files may contain sensitive data and must not be committed
 to the public dotfiles repository.
+
+## Menu Bar
+
+AutomatorでHelperを常時実行するため、ScriptMonitorの進捗アイコンがメニューバーに表示される。
+
+非表示にする場合は、システム設定 > メニューバー > ScriptMonitorをOFFにする。
+
+非表示にしてもHelperの動作には影響しない。
+macOS 26.7.3で動作確認済み。

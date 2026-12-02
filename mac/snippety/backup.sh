@@ -30,4 +30,3 @@ python3 -m json.tool "$tmpfile" > /dev/null
 mv -f "$tmpfile" "$BACKUP_FILE"
 
 printf '[SUCCESS] Snippety backup: %s\n' "$BACKUP_FILE"
-
