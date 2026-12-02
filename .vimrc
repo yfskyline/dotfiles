@@ -35,7 +35,10 @@ set ambiwidth=single
 
 " Tab/Indent Settings
 set list listchars=tab:\▸\-
-set softtabstop=4
+set tabstop=4
+set shiftwidth=2
+set softtabstop=-1
+set expandtab
 " set autoindent
 " set smartindent
 
@@ -53,17 +56,14 @@ endif
 filetype plugin indent on
 augroup FileTypeSettings
 	autocmd!
-	autocmd FileType c setlocal tabstop=2 shiftwidth=2 expandtab
-	autocmd FileType cpp setlocal tabstop=2 shiftwidth=2 expandtab
+    autocmd FileType * setlocal softtabstop=-1
+	autocmd FileType c,cpp setlocal tabstop=2 shiftwidth=2 expandtab
 	autocmd FileType python setlocal tabstop=4 shiftwidth=4 expandtab
 	autocmd FileType dockerfile setlocal tabstop=4 shiftwidth=4 expandtab
-	autocmd FileType yaml setlocal tabstop=2 shiftwidth=2 expandtab
-	autocmd FileType json setlocal tabstop=2 shiftwidth=2 expandtab
+	autocmd FileType yaml,json,jsonc setlocal tabstop=2 shiftwidth=2 expandtab
 	autocmd FileType markdown setlocal tabstop=4 shiftwidth=4 expandtab wrap
-	autocmd FileType html setlocal tabstop=2 shiftwidth=2 expandtab
-	autocmd FileType css setlocal tabstop=2 shiftwidth=2 expandtab
-	autocmd FileType javascript setlocal tabstop=2 shiftwidth=2 expandtab
-	autocmd FileType typescript setlocal tabstop=2 shiftwidth=2 expandtab
+	autocmd FileType html,css,javascript,typescript setlocal tabstop=2 shiftwidth=2 expandtab
+	autocmd FileType sh,bash,zsh setlocal tabstop=4 shiftwidth=4 noexpandtab
 augroup END
 
 
