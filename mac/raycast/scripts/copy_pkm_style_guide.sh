@@ -2,7 +2,7 @@
 
 # @raycast.schemaVersion 1
 # @raycast.title Copy PKM Style Guide
-# @raycast.mode compact
+# @raycast.mode silent
 # @raycast.packageName PKM
 # @raycast.description Copy PKM style rules as an MD file
 
