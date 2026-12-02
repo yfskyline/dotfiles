@@ -48,7 +48,11 @@ setup_app() {
 	printf '%s\n' "$LOG Setup $app..."
 	echo "$instructions"
 
-	if ! open -a "$app"; then
+	if [[ "$id" == "raycast" ]]; then
+		bash "$HOME/dotfiles/mac/setup/setup_raycast.sh" || return 1
+	elif [[ "$id" == "snippety-helper" ]]; then
+		bash "$HOME/dotfiles/mac/setup/setup_snippety.sh" || return 1
+	elif ! open -a "$app"; then
 		printf '%s\n' "$FAILED Could not open $app" >&2
 		return 1
 	fi
@@ -82,7 +86,7 @@ setup_app 1password "1Password" \
 	"Sign in, unlock the vault, and configure the SSH agent."
 
 setup_app raycast "Raycast" \
-	"Complete onboarding, permissions, and keyboard shortcuts."
+	"Import skyline.rayconfig, grant permissions, and verify keyboard shortcuts."
 
 setup_app hammerspoon "Hammerspoon" \
 	"Grant Accessibility permission and verify the dotfiles configuration."
@@ -98,6 +102,10 @@ setup_app line "LINE" \
 
 setup_app snippety "Snippety" \
 	"Sign in and configure sync."
+setup_app snippety-helper "SnippetyHelper" \
+	"Verify the login item and start /Applications/SnippetyHelper.app if not running.
+Allow access to other app data and Google Chrome when prompted.
+Verify that the Helper and HackMD snippet work correctly."
 
 setup_app discord "Discord" \
 	"Sign in to your account."

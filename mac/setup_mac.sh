@@ -161,7 +161,7 @@ fi
 
 # setup scripts
 echo -e "$LOG macOS system configuration setup scripts..."
-if bash "$HOME/dotfiles/mac/defaults/index.sh"; then
+if bash "$HOME/dotfiles/mac/setup/automatic.sh"; then
 	echo -e "$SUCCESS macOS system configuration setup completed"
 else
 	echo -e "$FAILED macOS system configuration setup failed"
@@ -228,12 +228,17 @@ fi
 echo -e "$LOG macOS version..."
 sw_vers
 
-# Interactive application setup
-echo -e "$LOG Interactive application setup..."
-if bash "$HOME/dotfiles/mac/setup_apps.sh"; then
-	echo -e "$SUCCESS Interactive application setup completed"
+# Setup 1Password before accessing private repositories
+echo -e "$LOG Setup 1Password..."
+if bash "$HOME/dotfiles/mac/setup/interactive.sh" 1password; then
+	echo -e "$SUCCESS 1Password setup completed"
 else
-	echo -e "$FAILED Interactive application setup failed"
+	echo -e "$FAILED 1Password setup failed"
+	exit 1
+fi
+
+if [[ ! -f "${XDG_STATE_HOME:-$HOME/.local/state}/dotfiles/setup_apps/1password.done" ]]; then
+	echo -e "$FAILED 1Password setup is required"
 	exit 1
 fi
 
@@ -266,5 +271,14 @@ elif bash "$PRIVATE_DOTFILES/setup.sh"; then
 	echo -e "$SUCCESS private-dotfiles setup completed"
 else
 	echo -e "$FAILED private-dotfiles setup failed"
+	exit 1
+fi
+
+# Interactive application setup
+echo -e "$LOG Interactive application setup..."
+if bash "$HOME/dotfiles/mac/setup/interactive.sh"; then
+	echo -e "$SUCCESS Interactive application setup completed"
+else
+	echo -e "$FAILED Interactive application setup failed"
 	exit 1
 fi
