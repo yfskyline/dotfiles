@@ -112,11 +112,8 @@ for corner in tl tr bl br; do
     defaults write com.apple.dock "wvous-${corner}-modifier" -int 0
 done
 
-killall Dock
-
-
 # Wipe all app icons from the Dock exclude Finder and Trash
 defaults write com.apple.dock persistent-apps -array
 
 # apply the settings
-killall Dock
+killall Dock 2>/dev/null || true
