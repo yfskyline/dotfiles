@@ -17,6 +17,15 @@ LOG="${CYAN}[LOG    ]${RESET}"
 
 printf "%sMac Setup Script%s\n" "${BLUE}" "${RESET}"
 
+# Enable Touch ID for sudo
+echo -e "$LOG setup sudo Touch ID..."
+if bash "$HOME/dotfiles/mac/setup/setup_sudo.sh"; then
+    echo -e "$SUCCESS sudo Touch ID setup completed"
+else
+    echo -e "$FAILED sudo Touch ID setup failed"
+    exit 1
+fi
+
 echo -e "$LOG basic dotfiles link..."
 if bash "$HOME"/dotfiles/dotfilesLink.sh; then
 	echo -e "$SUCCESS dotfiles setup completed"
